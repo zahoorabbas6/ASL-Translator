@@ -1,0 +1,7 @@
+opencv-python
+mediapipe
+numpy
+onnxruntime
+PySide6
+pyttsx3
+huggingface_hub

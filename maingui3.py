@@ -52,7 +52,7 @@ CAMERA_WIDTH = 960
 CAMERA_HEIGHT = 540
 
 # Recognition
-CONFIDENCE_THRESHOLD = 0.60
+CONFIDENCE_THRESHOLD = 0.50
 MARGIN_THRESHOLD = 0.15
 
 HISTORY_SIZE = 9
@@ -78,10 +78,10 @@ VOICE_VOLUME = 1.0
 # COLORS
 # ============================================================
 
-BG = "#07111F"
-BG2 = "#0A1627"
+BG = "#004D69"
+BG2 = "#048966"
 
-CARD = "#0F1C2E"
+CARD = "#2B397F"
 CARD_HOVER = "#14253B"
 
 BORDER = "#21344C"
